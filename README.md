@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://nexus.tizianogargani.workers.dev/marketing/logo-512.png" width="96" alt="Logo di Loudnook">
+  <img src="https://loudnook.com/marketing/logo-512.png" width="96" alt="Logo di Loudnook">
 </p>
 
 <h1 align="center">Scarica Loudnook</h1>
@@ -12,7 +12,7 @@
 | **Mac con chip Apple** (M1, M2, M3, M4) | [Loudnook-mac-arm64.dmg](https://github.com/framentis/loudnook-download/releases/latest/download/Loudnook-mac-arm64.dmg) |
 | **Mac con processore Intel** | [Loudnook-mac-x64.dmg](https://github.com/framentis/loudnook-download/releases/latest/download/Loudnook-mac-x64.dmg) |
 
-Non vuoi installare niente? Usa Loudnook [nel browser](https://nexus.tizianogargani.workers.dev/app).
+Non vuoi installare niente? Usa Loudnook [nel browser](https://loudnook.com/app).
 
 ## Come si installa
 
